@@ -1,0 +1,6 @@
+config.json
+voice.md
+*.log
+.DS_Store
+node_modules/
+__pycache__/
